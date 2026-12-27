@@ -13,7 +13,7 @@
 
 ## NESPass database
 
-NESPass is a derivative of KeePassXC, using the same encrypted KDBX database format. New vaults default to the display name `NESPass` and filename `nespass.kdbx` unless the user has configured a different default. Save the vault outside the source repository, for example `D:\\NESPass-Vault\\nespass.kdbx` on Windows. Existing `.kdbx` databases remain compatible; keep a verified backup before renaming an existing vault. Never commit personal vaults, key files, passwords, recovery codes, or exports to Git. The upstream project links and badges above describe KeePassXC, not NESPass build or security status.
+NESPass is a derivative of KeePassXC, using the same encrypted KDBX database format. New vaults default to the display name `NESPass` and filename `nespass.kdbx` unless the user has configured a different default. Save the vault outside the source repository, for example `D:\NESPass-Vault\nespass.kdbx` on Windows. Existing `.kdbx` databases remain compatible; keep a verified backup before renaming an existing vault. Never commit personal vaults, key files, passwords, recovery codes, or exports to Git. The upstream project links and badges above describe KeePassXC, not NESPass build or security status.
 
 ## Quick Start
 
