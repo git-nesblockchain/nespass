@@ -2569,7 +2569,7 @@ bool DatabaseWidget::saveAs()
         QString defaultFileName = config()->get(Config::DefaultDatabaseFileName).toString();
         oldFilePath =
             QDir::toNativeSeparators(FileDialog::getLastDir("db") + "/"
-                                     + (defaultFileName.isEmpty() ? tr("Passwords").append(".kdbx") : defaultFileName));
+                                     + (defaultFileName.isEmpty() ? QStringLiteral("nespass.kdbx") : defaultFileName));
     }
     const QString newFilePath = fileDialog()->getSaveFileName(
         this, tr("Save database as"), oldFilePath, tr("KeePass 2 Database").append(" (*.kdbx)"));
@@ -2659,7 +2659,7 @@ bool DatabaseWidget::saveBackup()
         QString defaultFileName = config()->get(Config::DefaultDatabaseFileName).toString();
         oldFilePath =
             QDir::toNativeSeparators(FileDialog::getLastDir("db") + "/"
-                                     + (defaultFileName.isEmpty() ? tr("Passwords").append(".kdbx") : defaultFileName));
+                                     + (defaultFileName.isEmpty() ? QStringLiteral("nespass.kdbx") : defaultFileName));
     }
 
     const QString newFilePath = fileDialog()->getSaveFileName(this,
