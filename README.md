@@ -1,3 +1,18 @@
+# NESPass — NESBLOCKCHAIN
+
+> **Development preview / รุ่นพัฒนา:** independent fork of [KeePassXC](https://github.com/keepassxreboot/keepassxc). The window title and CLI description are branded NESPass. No production release or installer exists yet.
+
+NESPass uses the upstream KDBX encryption and vault code unchanged. Do not open a real vault until the fork has been built, tested and reviewed. Internal application identity, IPC, configuration and installer IDs still overlap with KeePassXC, so test this branch in an isolated VM or disposable user profile only.
+
+- Development guide: [NESPass roadmap](nespass/README.md)
+- Windows development build: [Build-Preview.ps1](nespass/Build-Preview.ps1)
+- Intended future WinGet ID: `NESBLOCKCHAIN.NESPass` (not published)
+- Original copyright and licenses are retained in [COPYING](COPYING). This project is not endorsed by the upstream team.
+
+---
+
+## Upstream documentation (retained for attribution)
+
 # <img src="https://keepassxc.org/assets/img/keepassxc.svg" width="40" height="40"/> KeePassXC
 
 [![OpenSSF Best Practices](https://bestpractices.coreinfrastructure.org/projects/6326/badge)](https://bestpractices.coreinfrastructure.org/projects/6326)
