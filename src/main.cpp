@@ -71,6 +71,8 @@ int main(int argc, char** argv)
     // don't set organizationName as that changes the return value of
     // QStandardPaths::writableLocation(QDesktopServices::DataLocation)
     Application::setApplicationName("KeePassXC");
+    // NESPass development branding; legacy application identity is retained until isolation audit.
+    QGuiApplication::setApplicationDisplayName("NESPass");
     Application::setApplicationVersion(KEEPASSXC_VERSION);
     app.setProperty("KPXC_QUALIFIED_APPNAME", "org.keepassxc.KeePassXC");
 
@@ -83,7 +85,7 @@ int main(int argc, char** argv)
     }
 
     QCommandLineParser parser;
-    parser.setApplicationDescription(QObject::tr("KeePassXC - cross-platform password manager"));
+    parser.setApplicationDescription(QObject::tr("NESPass - cross-platform password manager (development preview)"));
     parser.addPositionalArgument(
         "filename(s)", QObject::tr("filenames of the password databases to open (*.kdbx)"), "[filename(s)]");
 
