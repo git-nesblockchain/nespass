@@ -10,6 +10,11 @@
 
 [KeePassXC](https://keepassxc.org) is a modern, secure, and open-source password manager that stores and manages your most sensitive information. You can run KeePassXC on Windows, macOS, and Linux systems. KeePassXC is for people with extremely high demands of secure personal data management. It saves many different types of information, such as usernames, passwords, URLs, attachments, and notes in an offline, encrypted file that can be stored in any location, including private and public cloud solutions. For easy identification and management, user-defined titles and icons can be specified for entries. In addition, entries are sorted into customizable groups. An integrated search function allows you to use advanced patterns to easily find any entry in your database. A customizable, fast, and easy-to-use password generator utility allows you to create passwords with any combination of characters or easy to remember passphrases.
 
+
+## NESPass database
+
+NESPass is a derivative of KeePassXC, using the same encrypted KDBX database format. New vaults default to the display name `NESPass` and filename `nespass.kdbx` unless the user has configured a different default. Save the vault outside the source repository, for example `D:\\NESPass-Vault\\nespass.kdbx` on Windows. Existing `.kdbx` databases remain compatible; keep a verified backup before renaming an existing vault. Never commit personal vaults, key files, passwords, recovery codes, or exports to Git. The upstream project links and badges above describe KeePassXC, not NESPass build or security status.
+
 ## Quick Start
 
 The [QuickStart Guide](https://keepassxc.org/docs/KeePassXC_GettingStarted.html) gets you started using KeePassXC on your Windows, macOS, or Linux computer using pre-compiled binaries from the [downloads page](https://keepassxc.org/download). Additionally, individual Linux distributions may ship their own versions, so please check your distribution's package list to see if KeePassXC is available. Detailed documentation is available in the [User Guide](https://keepassxc.org/docs/KeePassXC_UserGuide.html).
