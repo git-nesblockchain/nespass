@@ -32,3 +32,7 @@ out/
 # vcpkg
 vcpkg_installed*/
 
+
+# Private NESPass vaults (never commit personal databases)
+nespass.kdbx
+nespass.kdbx.*

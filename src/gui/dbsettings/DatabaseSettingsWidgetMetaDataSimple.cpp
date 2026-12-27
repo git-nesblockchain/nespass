@@ -34,7 +34,7 @@ void DatabaseSettingWidgetMetaData::initialize()
 {
     Metadata* meta = m_db->metadata();
     auto name = meta->name();
-    m_ui->databaseName->setText(name.isEmpty() ? tr("Passwords") : name);
+    m_ui->databaseName->setText(name.isEmpty() ? tr("NESPass") : name);
     m_ui->databaseDescription->setText(meta->description());
 
     m_ui->databaseName->setFocus();
