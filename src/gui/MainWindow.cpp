@@ -76,7 +76,7 @@
 #include "mainwindowadaptor.h"
 #endif
 
-const QString MainWindow::BaseWindowTitle = "KeePassXC";
+const QString MainWindow::BaseWindowTitle = "NESPass";
 
 MainWindow* g_MainWindow = nullptr;
 MainWindow* getMainWindow()
